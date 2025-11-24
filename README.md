@@ -1,73 +1,76 @@
-# Welcome to your Lovable project
+# Doğtaş - Modern Furniture & Home Decor
 
-## Project info
+A modern e-commerce platform for Doğtaş furniture collections, built with React, TypeScript, and Tailwind CSS.
 
-**URL**: https://lovable.dev/projects/d5a24134-bf33-4bac-bf43-ebce47038248
+## Features
 
-## How can I edit this code?
+- **Product Catalog**: Browse furniture by categories (Living Room, Bedroom, Dining Room, Outdoor)
+- **Product Details**: View detailed product information with image galleries
+- **Search Functionality**: Search products by name, description, or category
+- **Multi-language Support**: English, Turkish, and Russian translations
+- **Admin Dashboard**: Manage products and categories with URL-based product scraping
+- **Responsive Design**: Optimized for mobile, tablet, and desktop devices
 
-There are several ways of editing your application.
+## Technologies
 
-**Use Lovable**
+- **Vite** - Build tool and dev server
+- **React** - UI library
+- **TypeScript** - Type safety
+- **Tailwind CSS** - Styling
+- **shadcn/ui** - UI components
+- **React Router** - Client-side routing
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/d5a24134-bf33-4bac-bf43-ebce47038248) and start prompting.
+## Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+- Node.js (v18 or higher)
+- npm or yarn
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+### Installation
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# Install dependencies
+npm install
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
 ```
 
-**Edit a file directly in GitHub**
+## Project Structure
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```
+src/
+├── components/     # Reusable UI components
+├── pages/          # Page components
+├── contexts/       # React contexts (Search, Language)
+├── lib/            # API store and utilities
+├── hooks/          # Custom React hooks
+└── utils/          # Utility functions and translations
+```
 
-**Use GitHub Codespaces**
+## Development
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+The development server runs on `http://localhost:8080` by default.
 
-## What technologies are used for this project?
+For backend API, see `simple-server.mjs` for server setup instructions.
 
-This project is built with:
+## Deployment
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Build the project for production:
 
-## How can I deploy this project?
+```sh
+npm run build
+```
 
-Simply open [Lovable](https://lovable.dev/projects/d5a24134-bf33-4bac-bf43-ebce47038248) and click on Share -> Publish.
+The `dist/` directory contains the production-ready files.
 
-## Can I connect a custom domain to my Lovable project?
+## License
 
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Private project - All rights reserved.

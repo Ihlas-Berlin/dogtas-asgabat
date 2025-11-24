@@ -1,0 +1,431 @@
+{
+  "categories": [
+    {
+      "name": "Гостинная",
+      "nameRu": "Гостинная",
+      "nameTk": "Myhman otagy",
+      "color": "bg-blue-500",
+      "isActive": true,
+      "id": "myhman-otagy",
+      "productCount": 0
+    },
+    {
+      "name": "Мягкая мебель",
+      "nameRu": "Мягкая мебель",
+      "nameTk": "Ýumşak mebel",
+      "color": "bg-blue-500",
+      "isActive": true,
+      "id": "мягкая-мебель",
+      "productCount": 1
+    },
+    {
+      "name": "ТВ Подставка",
+      "nameRu": "ТВ Подставка",
+      "nameTk": "TV Stendler",
+      "color": "bg-blue-500",
+      "isActive": true,
+      "id": "тв-подставка",
+      "productCount": 1
+    },
+    {
+      "name": "Кухня",
+      "nameRu": "Кухня",
+      "nameTk": "Aşhana",
+      "color": "bg-blue-500",
+      "isActive": true,
+      "id": "кухня",
+      "productCount": 0
+    },
+    {
+      "name": "Офис",
+      "nameRu": "Офис",
+      "nameTk": "Ofis",
+      "color": "bg-blue-500",
+      "isActive": true,
+      "id": "офис",
+      "productCount": 0
+    },
+    {
+      "name": "Спальная",
+      "nameRu": "Спальная",
+      "nameTk": "Ýatylýan otag",
+      "color": "bg-blue-500",
+      "isActive": true,
+      "id": "спальная",
+      "productCount": 0
+    },
+    {
+      "name": "Улица",
+      "nameRu": "Улица",
+      "nameTk": "Аçyk mebel",
+      "color": "bg-blue-500",
+      "isActive": true,
+      "id": "улица",
+      "productCount": 0
+    },
+    {
+      "name": "Дополнительная мебель",
+      "nameRu": "Дополнительная мебель",
+      "nameTk": "Goşmaça mebel",
+      "color": "bg-blue-500",
+      "isActive": true,
+      "id": "дополнительная-мебель",
+      "productCount": 0
+    }
+  ],
+  "subcategories": [
+    {
+      "name": "Книжные полки",
+      "nameRu": "Книжные полки",
+      "nameTk": "Kitaplyklar",
+      "image": "/uploads/product_8d795a386311d455c40c5b57e150f65b.webp",
+      "categoryId": "тв-подставка",
+      "isActive": true,
+      "id": "1763550566822",
+      "productCount": 1
+    },
+    {
+      "name": "Журнальные столики",
+      "nameRu": "Журнальные столики",
+      "nameTk": "Žurnal stollary",
+      "image": "/uploads/product_3ad2f5ab433ed1713bb15fc411c211a5.webp",
+      "categoryId": "тв-подставка",
+      "isActive": true,
+      "id": "1763550626193",
+      "productCount": 0
+    },
+    {
+      "name": "Консоли",
+      "nameRu": "Консоли",
+      "nameTk": "Konsollar",
+      "image": "/uploads/product_ea85eb29bb0bf0fa17a881d06785ba68.webp",
+      "categoryId": "myhman-otagy",
+      "isActive": true,
+      "id": "1763555179532",
+      "productCount": 0
+    },
+    {
+      "name": "Витрины",
+      "nameRu": "Витрины",
+      "nameTk": "Witrinalar",
+      "image": "/uploads/product_65f2520571b19d76dcd3a20e989f9edf.webp",
+      "categoryId": "myhman-otagy",
+      "isActive": true,
+      "id": "1763555246251",
+      "productCount": 0
+    },
+    {
+      "name": "Столы со Стульями",
+      "nameRu": "Столы со Стульями",
+      "nameTk": "Stollar we Oturgyçlar",
+      "image": "/uploads/product_9806b6d659a40cba45443b369b8542b4.webp",
+      "categoryId": "myhman-otagy",
+      "isActive": true,
+      "id": "1763555401004",
+      "productCount": 0
+    },
+    {
+      "name": "Угловые диваны",
+      "nameRu": "Угловые диваны",
+      "nameTk": "Burçly diwanlar",
+      "image": "/uploads/product_8621ebf73305b0963a90ba537df1dfc0.webp",
+      "categoryId": "мягкая-мебель",
+      "isActive": true,
+      "id": "1763555539461",
+      "productCount": 0
+    },
+    {
+      "name": "Большие диваны",
+      "nameRu": "Большие диваны",
+      "nameTk": "Uly diwanlar",
+      "image": "/uploads/product_4a9f7205ae5637a771ca77d0b7184a68.webp",
+      "categoryId": "мягкая-мебель",
+      "isActive": true,
+      "id": "1763555593106",
+      "productCount": 1
+    },
+    {
+      "name": "Диваны Трансформеры",
+      "nameRu": "Диваны Трансформеры",
+      "nameTk": "Diwan krowatlar",
+      "image": "/uploads/product_28d767984e3c894d62fbca74d5fec2e7.webp",
+      "categoryId": "мягкая-мебель",
+      "isActive": true,
+      "id": "1763555649226",
+      "productCount": 0
+    },
+    {
+      "name": "Зеркала",
+      "nameRu": "Зеркала",
+      "nameTk": "Aýnalar",
+      "image": "/uploads/product_1763724965961.webp",
+      "categoryId": "кухня",
+      "isActive": true,
+      "id": "1763724968277",
+      "productCount": 0
+    },
+    {
+      "name": "Pабочий стол",
+      "nameRu": "Pабочий стол",
+      "nameTk": "Iş Stoly",
+      "image": "/uploads/product_1763725106981.webp",
+      "categoryId": "офис",
+      "isActive": true,
+      "id": "1763725113694",
+      "productCount": 0
+    },
+    {
+      "name": "Комод",
+      "nameRu": "Комод",
+      "nameTk": "Komodlar",
+      "image": "/uploads/product_1763725233257.webp",
+      "categoryId": "спальная",
+      "isActive": true,
+      "id": "1763725283736",
+      "productCount": 0
+    },
+    {
+      "name": "Столики",
+      "nameRu": "Столики",
+      "nameTk": "Stollar",
+      "image": "/uploads/product_1763725374051.webp",
+      "categoryId": "дополнительная-мебель",
+      "isActive": true,
+      "id": "1763725375001",
+      "productCount": 0
+    },
+    {
+      "name": "Садовый угловые Cтолы",
+      "nameRu": "Садовый угловые Cтолы",
+      "nameTk": "Bag burçlyk stollara",
+      "image": "/uploads/product_1763725511383.webp",
+      "categoryId": "улица",
+      "isActive": true,
+      "id": "1763725512928",
+      "productCount": 0
+    }
+  ],
+  "sets": [],
+  "products": [
+    {
+      "name": "SOLID Верхняя тумба",
+      "nameRu": "SOLID Верхняя тумба",
+      "nameTk": "SOLID Ýokarky Tumba",
+      "price": 3055,
+      "image": "/uploads/product_1763804320165.webp",
+      "images": [
+        "/uploads/product_1763804320165.webp",
+        "/uploads/product_1763804320186.webp",
+        "/uploads/product_1763804320199.webp"
+      ],
+      "description": "Добавьте в свою гостиную функциональный и стильный предмет мебели с помощью верхнего модуля книжного шкафа к тумбе под телевизор Solid. Элегантный модуль книжного шкафа, где можно разместить книги и предметы декора, придаст современный вид. Вы можете приобрести модуль книжного шкафа с тремя полками вместе с другими модулями тумбы под телевизор Solid.",
+      "descriptionRu": "Добавьте в свою гостиную функциональный и стильный предмет мебели с помощью верхнего модуля книжного шкафа к тумбе под телевизор Solid. Элегантный модуль книжного шкафа, где можно разместить книги и предметы декора, придаст современный вид. Вы можете приобрести модуль книжного шкафа с тремя полками вместе с другими модулями тумбы под телевизор Solid.",
+      "descriptionTk": "Myhman otagyňyza “Solid TV” stend kitapçasynyň ýokarky moduly bilen işleýän we ajaýyp eser goşuň. Kitaplary we bezeg zatlaryny görkezmek üçin ajaýyp bu ajaýyp kitapjagaz moduly, häzirki zaman täsirini goşýar. Üç tekjeli kitapjagaz modulyny beýleki Solid TV stend modullary bilen bilelikde satyn alyp bilersiňiz.",
+      "inStock": true,
+      "categoryId": "тв-подставка",
+      "subcategoryId": "1763550566822",
+      "isActive": true,
+      "width": 898,
+      "depth": 321,
+      "height": 173,
+      "weight": 46400,
+      "material": "Chipboard-polyurethane foam",
+      "attributes": {
+        "spec_0_nameRu": "Материал ножек",
+        "spec_0_nameTk": "Aýak materialy",
+        "spec_0_valueRu": "Металл",
+        "spec_0_valueTk": "Metal",
+        "spec_1_nameRu": "Цвет ножек",
+        "spec_1_nameTk": "Aýagyň reňki",
+        "spec_1_valueRu": "Металл-черный",
+        "spec_1_valueTk": "Metal - Gara",
+        "spec_2_nameRu": "Объем (м3)",
+        "spec_2_nameTk": "Gowrumi",
+        "spec_2_valueRu": "0,101 м3",
+        "spec_2_valueTk": "0.101 m3",
+        "spec_3_nameRu": "Максимальная грузоподъемность (кг)",
+        "spec_3_nameTk": "Iň ýokary ýük göterijiligi (kg)",
+        "spec_3_valueRu": "41,42568 кг",
+        "spec_3_valueTk": "41.42568 kg",
+        "spec_4_nameRu": "Основной цвет",
+        "spec_4_nameTk": "Esasy reňk",
+        "spec_4_valueRu": "Дуб",
+        "spec_4_valueTk": "Dub"
+      },
+      "hasDiscount": true,
+      "discountPercent": 40,
+      "id": "1763558903281"
+    },
+    {
+      "name": "Savana двойной диван",
+      "nameRu": "Savana двойной диван",
+      "nameTk": "Savana ikili diwan",
+      "price": 26550,
+      "image": "/uploads/product_1763804348825.webp",
+      "images": [
+        "/uploads/product_1763804348825.webp"
+      ],
+      "description": "Savana Double Sofa",
+      "descriptionRu": "Savana Double Sofa",
+      "descriptionTk": "Savana Double Sofa",
+      "inStock": true,
+      "categoryId": "мягкая-мебель",
+      "subcategoryId": "1763555593106",
+      "isActive": true,
+      "width": 1790,
+      "depth": 970,
+      "height": 160,
+      "attributes": {
+        "spec_0_nameRu": "Материал",
+        "spec_0_nameTk": "Material",
+        "spec_0_valueRu": "Деревянный",
+        "spec_0_valueTk": "Ahşap İskelet",
+        "spec_1_nameRu": "Подходит для животных",
+        "spec_1_nameTk": "Haýwanlar üçin",
+        "spec_1_valueRu": "Да",
+        "spec_1_valueTk": "Hawa",
+        "spec_2_nameRu": "Количество подушек",
+        "spec_2_nameTk": "Ýassyklaryň sany",
+        "spec_2_valueRu": "2",
+        "spec_2_valueTk": "2",
+        "spec_3_nameRu": "Место производства",
+        "spec_3_nameTk": "Önümçilik ýeri",
+        "spec_3_valueRu": "Турция",
+        "spec_3_valueTk": "Turkiye",
+        "spec_4_nameRu": "Максимальная грузоподъемность",
+        "spec_4_nameTk": "Iň ýokary ýük göterijiligi",
+        "spec_4_valueRu": "100 кг",
+        "spec_4_valueTk": "100 kg"
+      },
+      "hasDiscount": false,
+      "id": "1763575454053"
+    },
+    {
+      "name": "Двуспальная двухъярусная кровать",
+      "nameRu": "Двуспальная двухъярусная кровать",
+      "nameTk": "Iki adamlyk düşek",
+      "price": 13550,
+      "image": "/uploads/product_1763804369721.webp",
+      "images": [
+        "/uploads/product_1763804369721.webp",
+        "/uploads/product_1763804369736.webp",
+        "/uploads/product_1763804369756.webp",
+        "/uploads/product_1763804369764.webp",
+        "/uploads/product_1763804369773.webp"
+      ],
+      "description": "Большой диван",
+      "descriptionRu": "Большой диван",
+      "descriptionTk": "Uly diwan",
+      "inStock": true,
+      "categoryId": "мягкая-мебель",
+      "subcategoryId": "1763555593106",
+      "isActive": true,
+      "width": 1230,
+      "depth": 230,
+      "height": 110,
+      "weight": 22222,
+      "attributes": {
+        "spec_0_nameRu": "Спинка",
+        "spec_0_nameTk": "Yzky ýassyk",
+        "spec_0_valueRu": "Нет",
+        "spec_0_valueTk": "Ýok",
+        "spec_1_nameRu": "Цвет ткани",
+        "spec_1_nameTk": "Mata reňki",
+        "spec_1_valueRu": "Кремовый",
+        "spec_1_valueTk": "Krem",
+        "spec_2_nameRu": "Название ткани",
+        "spec_2_nameTk": "Mata ady",
+        "spec_2_valueRu": "Флисовый трикотаж",
+        "spec_2_valueTk": "Fleý Jersi",
+        "spec_3_nameRu": "Вместимость",
+        "spec_3_nameTk": "Sygylysyk",
+        "spec_3_valueRu": "Разная",
+        "spec_3_valueTk": "Üýtgeýär",
+        "spec_4_nameRu": "Место производства",
+        "spec_4_nameTk": "Önümçilik ýeri",
+        "spec_4_valueRu": "Турция",
+        "spec_4_valueTk": "Türkiýe"
+      },
+      "hasDiscount": false,
+      "id": "1763724425415"
+    },
+    {
+      "name": "Угловой диван Fausto",
+      "nameRu": "Угловой диван Fausto",
+      "nameTk": "Fausto burçly divan",
+      "price": 13870,
+      "image": "/uploads/product_1763804390428.webp",
+      "images": [
+        "/uploads/product_1763804390428.webp",
+        "/uploads/product_1763804390462.webp",
+        "/uploads/product_1763804390477.webp",
+        "/uploads/product_1763804390497.webp",
+        "/uploads/product_1763804390507.webp"
+      ],
+      "description": "Угловой диван Fausto привнесет в ваше жилое пространство современный дизайн и функциональность. Эта модель, обтянутая бархатной тканью с принтом в серых тонах, отличается одновременно стильным и спортивным стилем. Ножки из орехового дерева придают угловому дивану Fausto более естественный вид. Прочная конструкция ножек и высокие элементы легко чистятся, а пуговицы на рукавах создают уютную атмосферу. Губка 28 DNS повышает комфорт и долговечность сиденья. Угловое кресло Fausto — лучший выбор для тех, кто ценит комфорт и эстетику!",
+      "descriptionRu": "Угловой диван Fausto привнесет в ваше жилое пространство современный дизайн и функциональность. Эта модель, обтянутая бархатной тканью с принтом в серых тонах, отличается одновременно стильным и спортивным стилем. Ножки из орехового дерева придают угловому дивану Fausto более естественный вид. Прочная конструкция ножек и высокие элементы легко чистятся, а пуговицы на рукавах создают уютную атмосферу. Губка 28 DNS повышает комфорт и долговечность сиденья. Угловое кресло Fausto — лучший выбор для тех, кто ценит комфорт и эстетику!",
+      "descriptionTk": "Fausto burç divany ýaşaýyş giňişligiňize döwrebap dizaýn we funksiýalylyk getirýär. Gümüşümsi kadife matadan örtülen bu model owadan we sportiv görnüşe eýe. Gürgen agaç aýaklary Fausto burç divanyna has tebigy görnüş berýär. Aýaklaryň berk gurluşy we ýokary bölekler aňsat arassalanýar, koltuklaryň düwmeleri bolsa rahat atmosferany döredýär. 28 DNS gyrmygy oturgyçyň rahatlygyny we durnuklylygyny ýokarlandyrýar. Fausto burçly koltuk rahatlyk we estetika gymmatlandyrýanlar üçin iň oňat saýlawdyr!\n\nTranslated with DeepL.com (free version)",
+      "inStock": true,
+      "categoryId": "мягкая-мебель",
+      "subcategoryId": "1763555649226",
+      "isActive": true,
+      "width": 220,
+      "depth": 120,
+      "height": 110,
+      "weight": 21,
+      "attributes": {
+        "spec_0_nameRu": "Цвет ткани",
+        "spec_0_nameTk": "Töşemegiň reňki",
+        "spec_0_valueRu": "Серый",
+        "spec_0_valueTk": "Gülgüne",
+        "spec_1_nameRu": "Название ткани",
+        "spec_1_nameTk": "Töşemegiň ady",
+        "spec_1_valueRu": "Бархат с принтом",
+        "spec_1_valueTk": "Basylyp çap edilen samak",
+        "spec_2_nameRu": "Место производства",
+        "spec_2_nameTk": "Öndürilen ýeri",
+        "spec_2_valueRu": "Турция",
+        "spec_2_valueTk": "Türkiýe",
+        "spec_3_nameRu": "Цвет ткани",
+        "spec_3_nameTk": "Töwek reňki",
+        "spec_3_valueRu": "Рыбья кость Рыбный узор",
+        "spec_3_valueTk": "Herringbone balyk nusgasy",
+        "spec_4_nameRu": "Использование химикатов",
+        "spec_4_nameTk": "Himiki serişdeleriň ulanylyşy",
+        "spec_4_valueRu": "Нет",
+        "spec_4_valueTk": "Ýok",
+        "spec_5_nameRu": "Конструкция каркаса",
+        "spec_5_nameTk": "Ramyň gurluşy",
+        "spec_5_valueRu": "Деревянный/металлический каркас",
+        "spec_5_valueTk": "Agaj/metal ramka",
+        "spec_6_nameRu": "Устойчивость к свету",
+        "spec_6_nameTk": "Reňk durnuklylygy",
+        "spec_6_valueRu": "Да",
+        "spec_6_valueTk": "Hawa",
+        "spec_7_nameRu": "Дружественный к животным",
+        "spec_7_nameTk": "Haýwanlara amatly",
+        "spec_7_valueRu": "Нет",
+        "spec_7_valueTk": "Ýok"
+      },
+      "hasDiscount": true,
+      "discountPercent": 40,
+      "id": "1763726634593"
+    }
+  ],
+  "sales": [
+    {
+      "productIds": [
+        "1763558903281"
+      ],
+      "isActive": true,
+      "id": "1763559257787"
+    },
+    {
+      "productIds": [
+        "1763726634593"
+      ],
+      "isActive": true,
+      "id": "1763726820779"
+    }
+  ]
+}

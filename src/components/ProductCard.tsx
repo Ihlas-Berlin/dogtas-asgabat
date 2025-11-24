@@ -2,6 +2,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Heart, ShoppingCart } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { LazyImage } from "./LazyImage";
 
 interface ProductCardProps {
   name: string;
@@ -15,7 +16,7 @@ export const ProductCard = ({ name, price, originalPrice, image, badge }: Produc
   return (
     <Card className="group overflow-hidden transition-all duration-500 hover:shadow-[var(--shadow-elegant)] border-0">
       <div className="relative aspect-square overflow-hidden bg-muted">
-        <img
+        <LazyImage
           src={image}
           alt={name}
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

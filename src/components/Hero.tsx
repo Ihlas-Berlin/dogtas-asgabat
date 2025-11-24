@@ -1,18 +1,17 @@
 import { Button } from "@/components/ui/button";
 import { ChevronRight } from "lucide-react";
-import heroImage from "@/assets/hero-living-room.jpg";
+import heroImage from "@/assets/slider-image.webp";
 
 export const Hero = () => {
   return (
-    <section className="relative h-[600px] md:h-[700px] w-full overflow-hidden">
-      <div
-        className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url(${heroImage})` }}
-      >
-        <div className="absolute inset-0" style={{ background: 'var(--gradient-hero)' }} />
-      </div>
+    <section className="relative w-full">
+      <img 
+        src={heroImage} 
+        alt="Hero" 
+        className="w-full h-auto object-cover"
+      />
 
-      <div className="relative h-full container mx-auto px-4 flex items-center">
+      {/* <div className="relative h-full container mx-auto px-4 flex items-center">
         <div className="max-w-2xl space-y-6 animate-fade-in">
           <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold text-primary-foreground leading-tight">
             Modern Living Spaces
@@ -30,7 +29,7 @@ export const Hero = () => {
             </Button>
           </div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 };

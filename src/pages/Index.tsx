@@ -1,20 +1,29 @@
 import { Navigation } from "@/components/Navigation";
-import { Hero } from "@/components/Hero";
+import { ProductCarousel } from "@/components/ProductCarousel";
+import { Hero2 } from "@/components/Hero2";
 import { CategoryCard } from "@/components/CategoryCard";
 import { ProductCard } from "@/components/ProductCard";
 import { Footer } from "@/components/Footer";
 import bedroomImage from "@/assets/bedroom-collection.jpg";
 import diningImage from "@/assets/dining-collection.jpg";
 import sofaImage from "@/assets/sofa-product.jpg";
+import { NewArrivalsCarousel } from "@/components/NewArrivalsCarousel";
+import { SalesCarousel } from "@/components/SalesCarousel";
+import { PopularSection } from "@/components/PopularSection";
+import { Hero3 } from "@/components/Hero3";
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Navigation />
-      <Hero />
-
+      <SalesCarousel />
+      <ProductCarousel />
+      <Hero2 />
+      <NewArrivalsCarousel />
+      <PopularSection />
+      <Hero3 />
       {/* Categories Section */}
-      <section className="container mx-auto px-4 py-20">
+      {/* <section className="container mx-auto px-4 py-20">
         <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Explore Our Collections
@@ -41,10 +50,10 @@ const Index = () => {
             image={sofaImage}
           />
         </div>
-      </section>
+      </section> */}
 
       {/* Deals Section */}
-      <section className="bg-secondary/30 py-20">
+      {/* <section className="bg-secondary/30 py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <div className="inline-block px-4 py-2 bg-accent text-accent-foreground rounded-full text-sm font-semibold mb-4">
@@ -61,38 +70,38 @@ const Index = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             <ProductCard
               name="Luxe Leather Sofa"
-              price="₺32,999"
-              originalPrice="₺42,999"
+              price="32,999 TMT"
+              originalPrice="42,999 TMT"
               image={sofaImage}
               badge="25% OFF"
             />
             <ProductCard
               name="Modern Bedroom Set"
-              price="₺45,999"
-              originalPrice="₺59,999"
+              price="45,999 TMT"
+              originalPrice="59,999 TMT"
               image={bedroomImage}
               badge="BESTSELLER"
             />
             <ProductCard
               name="Elegant Dining Set"
-              price="₺28,999"
-              originalPrice="₺36,999"
+              price="28,999 TMT"
+              originalPrice="36,999 TMT"
               image={diningImage}
               badge="NEW"
             />
             <ProductCard
               name="Premium Sofa Set"
-              price="₺38,999"
-              originalPrice="₺48,999"
+              price="38,999 TMT"
+              originalPrice="48,999 TMT"
               image={sofaImage}
               badge="20% OFF"
             />
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Features Section */}
-      <section className="container mx-auto px-4 py-20">
+      {/* <section className="container mx-auto px-4 py-20">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="text-center space-y-4">
             <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto">
@@ -122,7 +131,7 @@ const Index = () => {
             <p className="text-muted-foreground">Professional assembly and setup included</p>
           </div>
         </div>
-      </section>
+      </section> */}
 
       <Footer />
     </div>
